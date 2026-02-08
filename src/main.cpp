@@ -1,5 +1,6 @@
 #include <windows.h>
 #include <commdlg.h>
+#include <objidl.h>
 #include <gdiplus.h>
 #include <shellapi.h>
 
