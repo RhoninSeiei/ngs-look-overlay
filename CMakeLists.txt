@@ -19,4 +19,5 @@ target_compile_definitions(ngs-est PRIVATE
 target_link_libraries(ngs-est PRIVATE
     gdiplus
     comdlg32
+    comctl32
 )
